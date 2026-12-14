@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paperloom</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            Paperloom
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#personalize">Personalize</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart">
+            Cart: <span id="cart-count">0</span>
+            <button onclick="viewCart()">View Cart</button>
+        </div>
+    </header>
+
+    <div id="cart-message" class="cart-message"></div>
+    
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Make Every Page Yours</h1>
+
+            <p>
+                Discover stationery designed to match your style and everyday life.
+            </p>
+
+            <a href="#shop">Explore collection</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/banner.jpeg" class="banner" alt="Paperloom stationery">
+        </div>
+
+    </section>
+
+    <section class="products" id="shop">
+
+        <h2>Our Collection</h2>
+        <p>Explore stationery for your everyday needs.</p>
+
+        <div class="product-list">
+
+            <div class="product">
+                <img src="images/notebook.jpeg" alt="Notebooks">
+                <h3>Notebooks</h3>
+                <button onclick="addToCart('Notebooks')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/pens.jpeg" alt="Pens">
+                <h3>Pens</h3>
+                <button onclick="addToCart('Pens')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/giftbox.jpeg" alt="Gift Box">
+                <h3>Gift Box</h3>
+                <button onclick="addToCart('Gift Box')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/bookmark.jpeg" alt="Bookmarks">
+                <h3>Bookmarks</h3>
+                <button onclick="addToCart('Bookmarks')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/planner.jpeg" alt="Planners">
+                <h3>Planners</h3>
+                <button onclick="addToCart('Planners')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/stickers.jpeg" alt="Stickers">
+                <h3>Stickers</h3>
+                <button onclick="addToCart('Stickers')">Add to Cart</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="personalize" id="personalize">
+        <h2>Make It Personal</h2>
+        <p>
+            Add your name, choose your favourite colours
+            and create stationery that feels like you.
+        </p>
+        <a href="#">Personalize Now</a>
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>About Paperloom</h2>
+
+        <p>
+            Paperloom is a stationery brand that brings creativity
+            and personal touch to everyday essentials.
+            We believe stationery should reflect your style
+            and make every moment special.
+        </p>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Want to customize your stationery !!!!</p>
+
+        <p>Email: <a href="mailto:n230214@rguktn.ac.in">Email Us</a></p>
+
+        <p>We would love to hear from you!</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Paperloom. All rights reserved.</p>
+        <p>Stationery that feels like you.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
