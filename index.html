@@ -29,7 +29,7 @@
     </header>
 
     <div id="cart-message" class="cart-message"></div>
-    
+
     <section class="hero" id="home">
 
         <div class="hero-content">
@@ -117,17 +117,31 @@
 
     </section>
 
-    <section class="contact" id="contact">
+    
+<section class="contact" id="contact">
 
-        <h2>Contact Us</h2>
+    <h2>Contact Us</h2>
 
-        <p>Want to customize your stationery !!!!</p>
+    <p>Want to customize your stationery?</p>
+    <p>We would love to hear from you!</p>
 
-        <p>Email: <a href="mailto:n230214@rguktn.ac.in">Email Us</a></p>
+    <form id="contact-form">
 
-        <p>We would love to hear from you!</p>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
 
-    </section>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" placeholder="Enter your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
 
     <footer>
         <p>© 2026 Paperloom. All rights reserved.</p>

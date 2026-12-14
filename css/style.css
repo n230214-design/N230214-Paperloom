@@ -165,6 +165,43 @@ nav a {
     margin-bottom: 15px;
 }
 
+
+.contact form {
+    width: 60%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact textarea {
+    height: 100px;
+}
+
+.contact form button {
+    padding: 12px;
+    background-color: darkolivegreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .contact form {
+        width: 90%;
+    }
+}
+
+
 footer {
     background-color: darkolivegreen;
     color: white;

@@ -73,3 +73,13 @@ function clearCart() {
 
     alert("Your cart is empty now!");
 }
+
+document.getElementById("contact-form").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Thank you! Your message has been submitted successfully.");
+
+    document.getElementById("contact-form").reset();
+
+});
